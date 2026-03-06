@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StyleFlow Lite</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel controls">
+        <h1>StyleFlow Lite</h1>
+        <p>精简版人像风格编辑：上传图片并用滑块实时调整属性。</p>
+
+        <label class="file">
+          选择图片
+          <input id="upload" type="file" accept="image/*" />
+        </label>
+
+        <div id="sliders"></div>
+
+        <div class="buttons">
+          <button id="reset">重置参数</button>
+          <button id="download">下载结果</button>
+        </div>
+      </section>
+
+      <section class="panel preview">
+        <canvas id="canvas"></canvas>
+        <p id="hint">请先上传一张图片。</p>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
